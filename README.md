@@ -1,6 +1,6 @@
 # 📏 Pico Distance Meter
 
-  A simple ultrasonic distance measurement system powered by Raspberry Pi Pico and SSD1306 OLED.</b>
+  A simple ultrasonic distance measurement system powered by Raspberry Pi Pico and SSD1306 OLED.
 
   ![MicroPython](https://img.shields.io/badge/MicroPython-2B579A?style=for-the-badge&logo=micropython&logoColor=white)
   ![Raspberry Pi Pico](https://img.shields.io/badge/Raspberry%20Pi%20Pico-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
@@ -158,4 +158,4 @@ This project is open-source. You are free to study, modify, and improve the code
 
 ---
 
-Built with ❤️ using Raspberry Pi Pico and MicroPython.</b>
+Built with ❤️ using Raspberry Pi Pico and MicroPython.
