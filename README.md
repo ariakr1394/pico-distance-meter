@@ -83,7 +83,6 @@ Raspberry Pi Pico
 │
 ├── GP14 ───────── HC-SR04 TRIG
 ├── GP15 ───────── HC-SR04 ECHO
-│                  (via voltage divider)
 │
 ├── 3V3  ───────── OLED VCC
 ├── VBUS ───────── HC-SR04 VCC
